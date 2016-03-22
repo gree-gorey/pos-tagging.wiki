@@ -26,6 +26,25 @@
 * Информация о нестандартности грамматической формы, орфографических искажениях и т. п. 
 
 В основу метаязыка грамматических помет положена система сокращенных помет («тегов») на основе латинского алфавита:
+
+| N                            | V                     | Vbyt                         | A                       |
+|:----------------------------:|:---------------------:|:----------------------------:|:-----------------------:|
+| acc nom loc voc ins dat gen  | 1p 2p 3p              | 1p 2p 3p                     | acc nom ins loc dat gen | 
+| du sg pl                     | du sg pl              | du sg pl                     | anim                    |
+|                              | indic imper inf       | indic imper inf              | comp brev               |
+|                              | perf praes imperf aor | perf praes imperf aor analyt | du sg pl                |
+|                              | f m n                 |                              | f m n                   |
+
+| N-PRO                        | A-PRO                   | 
+|:----------------------------:|:-----------------------:|
+| acc nom loc ins dat gen      | acc nom ins loc dat gen |  
+| du sg pl                     | anim brev               | 
+|                              | f m n                   | 
+|                              | du sg pl                | 
+|                              |                         |
+
+
+
 N:
 acc nom loc voc ins dat gen
 du sg pl
