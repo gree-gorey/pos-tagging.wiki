@@ -27,9 +27,13 @@
 
 В основу метаязыка грамматических помет положена система сокращенных помет («тегов») на основе латинского алфавита:
 N:
-acc nom loc voc ins dat gen 
-du sg pl 
+
+acc nom loc voc ins dat gen
+
+du sg pl
+
 V:
+
 1p 2p 3p 
 du sg pl 
 indic imper inf 
