@@ -29,9 +29,7 @@
 N:
 
 acc nom loc voc ins dat gen
-
 du sg pl
-
 V:
 
 1p 2p 3p 
